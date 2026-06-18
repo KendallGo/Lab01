@@ -13,9 +13,11 @@
       <ul class="nav-links">
         <li><a href="#cursos">Cursos</a></li>
         <li><a href="#metodologia">Metodología</a></li>
+        <li><a href="#beneficios">Beneficios</a></li>
+        <li><a href="#testimonios">Testimonios</a></li>
       </ul>
     </nav>
-    <button id="btnTema" class="btn">Modo Oscuro</button>
+    <button id="btnTema" class="btn" aria-pressed="false">Modo Oscuro</button>
   </header>
 
   <main>
@@ -24,29 +26,92 @@
       <p>Programas personalizados para alcanzar tus metas internacionales.</p>
     </section>
 
+<aside class="promo-banner" aria-label="Aviso importante">
+  <h2>¡Inscripciones Abiertas 2026!</h2> <p>Matricula esta semana y obtén un 15% de descuento en tu primer nivel.</p>
+</aside>
+
     <section id="cursos">
+      <h2 class="section-title">Nuestros Cursos</h2>
       <div class="grid-container">
         <article class="card">
-          <img src="img/cursos.png" alt="Estudiantes en una clase de inglés" loading="lazy">
-          <h2>Inglés Intensivo</h2>
+          <img src="img/cursos.png" alt="icono de persona seleccionando cursos" loading="lazy">
+          <h3>Inglés Intensivo</h3>
           <p>Domina el idioma con nuestros cursos certificados.</p>
         </article>
         <article class="card">
           <img src="img/profesores.jpg" alt="Profesor nativo dando clase" loading="lazy">
-          <h2>Francés Avanzado</h2>
+          <h3>Francés Avanzado</h3>
           <p>Profundiza en la cultura y gramática francesa.</p>
         </article>
         <article class="card">
-          <img src="img/metodologia.jpg" alt="Material didáctico sobre una mesa" loading="lazy">
-          <h2>Alemán Técnico</h2>
+          <img src="img/aleman.png" alt="Material didáctico sobre una mesa" loading="lazy">
+          <h3>Alemán Técnico</h3>
           <p>Preparación especializada para profesionales.</p>
         </article>
+      </div>
+    </section>
+
+    <section id="metodologia" class="metodologia">
+      <h2 class="section-title">Nuestra Metodología</h2>
+      <p class="metodologia-intro">Combinamos práctica oral constante, materiales actualizados y grupos reducidos para que el aprendizaje sea real y aplicable desde la primera semana.</p>
+      <div class="metodo-flex">
+        <div class="metodo-item">
+          <img src="img/comunicacion.jpg" alt="personas comunicandose" loading="lazy">
+          <h3>Inmersión Comunicativa</h3>
+          <p>Clases centradas en conversación desde el primer nivel.</p>
+        </div>
+        <div class="metodo-item">
+          <img src="img/grupos.jpg" alt="personas comunicandose" loading="lazy">
+          <h3>Grupos Reducidos</h3>
+          <p>Máximo 10 estudiantes por grupo para una atención más personalizada.</p>
+        </div>
+        <div class="metodo-item">
+          <img src="img/seguimiento.jpg" alt="personas comunicandose" loading="lazy">
+          <h3>Seguimiento Continuo</h3>
+          <p>Evaluaciones periódicas para medir tu avance de forma real.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="beneficios" class="beneficios">
+      <h2 class="section-title">¿Por qué elegirnos?</h2>
+      <div class="beneficios-grid">
+        <div class="beneficio-item">
+          <img src="img/certificado.jpg" alt="personas comunicandose" loading="lazy">
+          <h3>Profesores Certificados</h3>
+          <p>Equipo docente con certificaciones internacionales.</p>
+        </div>
+        <div class="beneficio-item">
+          <img src="img/horarios.png" alt="personas comunicandose" loading="lazy">
+          <h3>Horarios Flexibles</h3>
+          <p>Modalidades diurna, vespertina y sabatina.</p>
+        </div>
+        <div class="beneficio-item">
+          <img src="img/recursos.jpg" alt="personas comunicandose" loading="lazy">
+          <h3>Material Incluido</h3>
+          <p>Libros y recursos digitales sin costo adicional.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonios" class="testimonios">
+      <h2 class="section-title">Lo que dicen nuestros estudiantes</h2>
+      <div class="testimonios-grid">
+        <blockquote class="testimonio-item">
+          <p>"Gracias al curso de Alemán Técnico logré aplicar a una beca en el extranjero. Excelente nivel de profesores."</p>
+          <cite>— Carlos M., Ingeniero de Software</cite>
+        </blockquote>
+        <blockquote class="testimonio-item">
+          <p>"El enfoque conversacional desde el primer día me dio la confianza que necesitaba para hablar inglés en mi trabajo."</p>
+          <cite>— María F., Desarrolladora Web</cite>
+        </blockquote>
       </div>
     </section>
   </main>
 
   <footer>
     <p>&copy; 2026 Global Idiomas - Centro de enseñanza</p>
+    <p>Contacto: info@globalidiomas.cr · San José, Costa Rica</p>
   </footer>
 
   <script src="js/script.js"></script>

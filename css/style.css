@@ -3,6 +3,8 @@
   --clr-text: #1e293b;
   --clr-primary: #0f766e;
   --clr-surface: #ffffff;
+  --clr-on-primary: #ffffff;
+  --clr-border: #ddd;
 }
 
 .dark {
@@ -10,23 +12,115 @@
   --clr-text: #f1f5f9;
   --clr-primary: #2dd4bf;
   --clr-surface: #1e293b;
+  --clr-on-primary: #0f172a;
+  --clr-border: #334155;
 }
 
-/* Reset básico (lo que pide el PDF de la Unidad II) */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
 body { font-family: 'Segoe UI', sans-serif; background-color: var(--clr-bg); color: var(--clr-text); transition: 0.3s; }
 
-.navbar { display: flex; justify-content: space-between; align-items: center; padding: 1.5rem 2rem; background: var(--clr-surface); border-bottom: 3px solid var(--clr-primary); }
-.nav-links { display: flex; gap: 2rem; list-style: none; }
-.hero { padding: 4rem 2rem; text-align: center; }
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--clr-primary);
+  outline-offset: 3px;
+}
 
-/* Grid para los cursos */
-.grid-container { display: grid; grid-template-columns: 1fr; gap: 2rem; padding: 2rem; }
-.card { background: var(--clr-surface); padding: 1.5rem; border-radius: 8px; border: 1px solid #ddd; }
-.card img { max-width: 100%; height: auto; border-radius: 4px; margin-bottom: 1rem; }
+.navbar { 
+  display: flex; 
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: space-between; 
+  align-items: center; 
+  padding: 1.5rem 2rem; 
+  background: var(--clr-surface); 
+  border-bottom: 3px solid var(--clr-primary); 
+}
 
-.btn { background: var(--clr-primary); color: white; border: none; padding: 0.6rem 1.2rem; cursor: pointer; border-radius: 4px; font-weight: bold; }
+.nav-links { 
+  display: flex; 
+  flex-wrap: wrap;
+  gap: 1.5rem; 
+  list-style: none; 
+}
 
-/* Responsividad */
-@media (min-width: 768px) { .grid-container { grid-template-columns: repeat(3, 1fr); } }
+.nav-links a { color: var(--clr-text); text-decoration: none; }
+
+.hero { padding: 6rem 2rem; text-align: center; }
+
+.promo-banner {
+  background: var(--clr-primary);
+  color: var(--clr-on-primary);
+  padding: 2.5rem 2rem;
+  text-align: center;
+  margin: 0 2rem;
+  border-radius: 8px;
+}
+.promo-banner h3 { margin-bottom: 0.5rem; }
+
+.section-title { text-align: center; padding: 5rem 2rem 2rem; }
+
+.grid-container { display: grid; grid-template-columns: 1fr; gap: 2rem; padding: 0 2rem 2rem; }
+.card { background: var(--clr-surface); padding: 2rem; border-radius: 8px; border: 1px solid var(--clr-border); }
+.card img, .metodo-item img, .beneficio-item img {
+  width: 100%;
+  height: 180px;         
+  object-fit: contain;   
+  border-radius: 4px;
+  margin-bottom: 1rem;
+  display: block;
+}
+.card h3 { margin-bottom: 0.5rem; }
+
+
+.btn { background: var(--clr-primary); color: var(--clr-on-primary); border: none; padding: 0.6rem 1.2rem; cursor: pointer; border-radius: 4px; font-weight: bold; }
+
+.metodologia { padding: 2rem; }
+.metodologia-intro { text-align: center; max-width: 600px; margin: 0 auto 3rem; }
+.metodo-flex { display: flex; flex-direction: column; gap: 2rem; }
+.metodo-item { background: var(--clr-surface); border: 1px solid var(--clr-border); padding: 2rem; border-radius: 8px; flex: 1; }
+.metodo-item h3 { margin-bottom: 0.5rem; }
+
+.beneficios { padding: 2rem; }
+.beneficios-grid { display: grid; grid-template-columns: 1fr; gap: 2rem; }
+.beneficio-item { background: var(--clr-surface); border: 1px solid var(--clr-border); padding: 2rem; border-radius: 8px; text-align: center; }
+.beneficio-item h3 { margin-bottom: 0.5rem; }
+
+.testimonios { padding: 2rem; }
+.testimonios-grid { display: grid; grid-template-columns: 1fr; gap: 2rem; }
+.testimonio-item { background: var(--clr-surface); border-left: 5px solid var(--clr-primary); padding: 2rem; border-radius: 0 8px 8px 0; }
+.testimonio-item p { font-style: italic; }
+.testimonio-item cite { display: block; margin-top: 1rem; font-style: normal; font-weight: bold; color: var(--clr-primary); }
+
+footer { text-align: center; padding: 4rem 2rem; background: var(--clr-surface); border-top: 1px solid var(--clr-border); }
+footer p { margin-bottom: 0.5rem; }
+
+@media (min-width: 600px) {
+  .metodo-flex { flex-direction: row; }
+  .beneficios-grid { grid-template-columns: repeat(2, 1fr); }
+  .testimonios-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (min-width: 768px) {
+  .grid-container { grid-template-columns: repeat(3, 1fr); }
+  .beneficios-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+
+.nav-links a:hover {
+  color: var(--clr-primary);
+  text-decoration: underline;
+}
+
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+}
+
+
+.btn:hover {
+  filter: brightness(1.1);
+  cursor: pointer;
+}
