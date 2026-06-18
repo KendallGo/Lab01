@@ -1,0 +1,32 @@
+:root {
+  --clr-bg: #f8fafc;
+  --clr-text: #1e293b;
+  --clr-primary: #0f766e;
+  --clr-surface: #ffffff;
+}
+
+.dark {
+  --clr-bg: #0f172a;
+  --clr-text: #f1f5f9;
+  --clr-primary: #2dd4bf;
+  --clr-surface: #1e293b;
+}
+
+/* Reset básico (lo que pide el PDF de la Unidad II) */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body { font-family: 'Segoe UI', sans-serif; background-color: var(--clr-bg); color: var(--clr-text); transition: 0.3s; }
+
+.navbar { display: flex; justify-content: space-between; align-items: center; padding: 1.5rem 2rem; background: var(--clr-surface); border-bottom: 3px solid var(--clr-primary); }
+.nav-links { display: flex; gap: 2rem; list-style: none; }
+.hero { padding: 4rem 2rem; text-align: center; }
+
+/* Grid para los cursos */
+.grid-container { display: grid; grid-template-columns: 1fr; gap: 2rem; padding: 2rem; }
+.card { background: var(--clr-surface); padding: 1.5rem; border-radius: 8px; border: 1px solid #ddd; }
+.card img { max-width: 100%; height: auto; border-radius: 4px; margin-bottom: 1rem; }
+
+.btn { background: var(--clr-primary); color: white; border: none; padding: 0.6rem 1.2rem; cursor: pointer; border-radius: 4px; font-weight: bold; }
+
+/* Responsividad */
+@media (min-width: 768px) { .grid-container { grid-template-columns: repeat(3, 1fr); } }
